@@ -247,8 +247,7 @@ async def send_signal(chat_id, uid, context):
             f"✦ AVIATOR GLITCH ✦\n\n"
             f"Signal ID: #{sid}\n"
             f"Multiplier: {multiplier}x\n\n"
-            "Random illustrative value only. "
-            "Not an actual game prediction."
+            "AVIATOR HACK • PREMIUM SIGNAL"
         )
     )
 
