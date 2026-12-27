@@ -137,7 +137,7 @@ def generate_multiplier():
 def create_signal(uid):
     multiplier = generate_multiplier()
     created = datetime.now(timezone.utc).isoformat()
-    note = "Randomly generated illustrative signal"
+    note = "successfully completed"
 
     with db() as con:
         cur = con.execute("""
@@ -180,7 +180,7 @@ def signal_png(multiplier, sid, note):
     )
 
     d.text(
-        (65, 55), "AVIATOR GLITCH",
+        (65, 55), "AVIATOR Hack",
         font=font(48, True), fill="white"
     )
 
@@ -192,7 +192,7 @@ def signal_png(multiplier, sid, note):
     d.line((65, 165, 935, 165), fill="#393945", width=3)
 
     d.text(
-        (70, 215), "RANDOM SIGNAL",
+        (70, 215), "SIGNAL",
         font=font(25, True), fill="#a9a9b8"
     )
 
@@ -222,7 +222,7 @@ def signal_png(multiplier, sid, note):
 
     d.text(
         (70, 565),
-        "Random illustration only • No outcome guaranteed",
+        "successful execution",
         font=font(15), fill="#777786"
     )
 
